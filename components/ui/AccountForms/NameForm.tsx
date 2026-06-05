@@ -25,18 +25,18 @@ export default function NameForm({ userName }: { userName: string }) {
 
   return (
     <Card
-      title="Your Name"
-      description="Please enter your full name, or a display name you are comfortable with."
+      title="Votre nom"
+      description="Entrez votre nom complet ou le nom d'affichage que vous souhaitez utiliser."
       footer={
         <div className="flex flex-col items-start justify-between sm:flex-row sm:items-center">
-          <p className="pb-4 sm:pb-0">64 characters maximum</p>
+          <p className="pb-4 sm:pb-0">64 caractères maximum</p>
           <Button
             variant="slim"
             type="submit"
             form="nameForm"
             loading={isSubmitting}
           >
-            Update Name
+            Mettre à jour
           </Button>
         </div>
       }
@@ -48,7 +48,7 @@ export default function NameForm({ userName }: { userName: string }) {
             name="fullName"
             className="w-1/2 p-3 rounded-md bg-zinc-800"
             defaultValue={userName}
-            placeholder="Your name"
+            placeholder="Votre nom"
             maxLength={64}
           />
         </form>

@@ -37,10 +37,10 @@ export default function ForgotPassword({
       >
         <div className="grid gap-2">
           <div className="grid gap-1">
-            <label htmlFor="email">Email</label>
+            <label htmlFor="email">E-mail</label>
             <input
               id="email"
-              placeholder="name@example.com"
+              placeholder="nom@exemple.com"
               type="email"
               name="email"
               autoCapitalize="none"
@@ -56,25 +56,25 @@ export default function ForgotPassword({
             loading={isSubmitting}
             disabled={disableButton}
           >
-            Send Email
+            Envoyer le lien
           </Button>
         </div>
       </form>
       <p>
         <Link href="/signin/password_signin" className="font-light text-sm">
-          Sign in with email and password
+          Se connecter avec e-mail et mot de passe
         </Link>
       </p>
       {allowEmail && (
         <p>
           <Link href="/signin/email_signin" className="font-light text-sm">
-            Sign in via magic link
+            Se connecter via lien magique
           </Link>
         </p>
       )}
       <p>
         <Link href="/signin/signup" className="font-light text-sm">
-          Don't have an account? Sign up
+          Pas encore de compte ? S'inscrire
         </Link>
       </p>
     </div>

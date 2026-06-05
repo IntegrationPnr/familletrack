@@ -33,10 +33,10 @@ export default function SignUp({ allowEmail, redirectMethod }: SignUpProps) {
       >
         <div className="grid gap-2">
           <div className="grid gap-1">
-            <label htmlFor="email">Email</label>
+            <label htmlFor="email">E-mail</label>
             <input
               id="email"
-              placeholder="name@example.com"
+              placeholder="nom@exemple.com"
               type="email"
               name="email"
               autoCapitalize="none"
@@ -44,10 +44,10 @@ export default function SignUp({ allowEmail, redirectMethod }: SignUpProps) {
               autoCorrect="off"
               className="w-full p-3 rounded-md bg-zinc-800"
             />
-            <label htmlFor="password">Password</label>
+            <label htmlFor="password">Mot de passe</label>
             <input
               id="password"
-              placeholder="Password"
+              placeholder="Mot de passe"
               type="password"
               name="password"
               autoComplete="current-password"
@@ -60,20 +60,20 @@ export default function SignUp({ allowEmail, redirectMethod }: SignUpProps) {
             className="mt-1"
             loading={isSubmitting}
           >
-            Sign up
+            Créer un compte
           </Button>
         </div>
       </form>
-      <p>Already have an account?</p>
+      <p>Vous avez déjà un compte ?</p>
       <p>
         <Link href="/signin/password_signin" className="font-light text-sm">
-          Sign in with email and password
+          Se connecter avec e-mail et mot de passe
         </Link>
       </p>
       {allowEmail && (
         <p>
           <Link href="/signin/email_signin" className="font-light text-sm">
-            Sign in via magic link
+            Se connecter via lien magique
           </Link>
         </p>
       )}

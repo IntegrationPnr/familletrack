@@ -29,12 +29,12 @@ export default function EmailForm({
 
   return (
     <Card
-      title="Your Email"
-      description="Please enter the email address you want to use to login."
+      title="Votre adresse e-mail"
+      description="Entrez l'adresse e-mail que vous souhaitez utiliser pour vous connecter."
       footer={
         <div className="flex flex-col items-start justify-between sm:flex-row sm:items-center">
           <p className="pb-4 sm:pb-0">
-            We will email you to verify the change.
+            Un e-mail de vérification vous sera envoyé pour confirmer le changement.
           </p>
           <Button
             variant="slim"
@@ -42,7 +42,7 @@ export default function EmailForm({
             form="emailForm"
             loading={isSubmitting}
           >
-            Update Email
+            Mettre à jour
           </Button>
         </div>
       }
@@ -54,7 +54,7 @@ export default function EmailForm({
             name="newEmail"
             className="w-1/2 p-3 rounded-md bg-zinc-800"
             defaultValue={userEmail ?? ''}
-            placeholder="Your email"
+            placeholder="Votre e-mail"
             maxLength={64}
           />
         </form>

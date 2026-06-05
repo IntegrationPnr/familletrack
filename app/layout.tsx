@@ -6,8 +6,8 @@ import { PropsWithChildren, Suspense } from 'react';
 import { getURL } from '@/utils/helpers';
 import 'styles/main.css';
 
-const title = 'Next.js Subscription Starter';
-const description = 'Brought to you by Vercel, Stripe, and Supabase.';
+const title = 'FamilleTrack — Gérez vos familles d\'impact';
+const description = 'Gérez vos familles d\'impact, suivez chaque âme.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(getURL()),
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 
 export default async function RootLayout({ children }: PropsWithChildren) {
   return (
-    <html lang="en">
+    <html lang="fr">
       <body className="bg-black">
         <Navbar />
         <main

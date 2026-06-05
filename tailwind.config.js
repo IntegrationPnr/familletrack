@@ -20,6 +20,14 @@ module.exports = {
       fontFamily: {
         sans: ['var(--font-sans)', ...fontFamily.sans]
       },
+      colors: {
+        brand: {
+          green: '#1a5c38',
+          'green-light': '#246b44',
+          gold: '#c9a227',
+          'gold-light': '#e0b92e'
+        }
+      },
       keyframes: {
         'accordion-down': {
           from: { height: 0 },

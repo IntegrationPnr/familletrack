@@ -63,12 +63,12 @@ export default async function SignIn({
         <Card
           title={
             viewProp === 'forgot_password'
-              ? 'Reset Password'
+              ? 'Réinitialiser le mot de passe'
               : viewProp === 'update_password'
-                ? 'Update Password'
+                ? 'Nouveau mot de passe'
                 : viewProp === 'signup'
-                  ? 'Sign Up'
-                  : 'Sign In'
+                  ? 'Créer un compte'
+                  : 'Connexion'
           }
         >
           {viewProp === 'password_signin' && (
@@ -101,7 +101,7 @@ export default async function SignIn({
             viewProp !== 'signup' &&
             allowOauth && (
               <>
-                <Separator text="Third-party sign-in" />
+                <Separator text="Connexion via un service tiers" />
                 <OauthSignIn />
               </>
             )}
