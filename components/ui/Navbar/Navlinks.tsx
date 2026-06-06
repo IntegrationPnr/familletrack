@@ -26,8 +26,8 @@ export default function Navlinks({ user }: NavlinksProps) {
             Tarifs
           </Link>
           {user && (
-            <Link href="/dashboard/membres" className={s.link}>
-              Membres
+            <Link href="/dashboard" className={s.link}>
+              Dashboard
             </Link>
           )}
           {user && (
