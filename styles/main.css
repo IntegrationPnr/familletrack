@@ -9,7 +9,7 @@
 }
 
 *:focus:not(ol) {
-  @apply outline-none ring-2 ring-pink-500 ring-opacity-50;
+  @apply outline-none ring-2 ring-[#c9a227] ring-opacity-40;
 }
 
 html {
